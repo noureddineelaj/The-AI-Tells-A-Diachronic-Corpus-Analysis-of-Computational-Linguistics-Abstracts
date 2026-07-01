@@ -1,0 +1,7 @@
+Desaire, H. et al. (2023) 'Distinguishing academic science writing    from humans or ChatGPT with over 99% accuracy using off-the-shelf machine learning tools,' Cell Reports Physical Science, 4(6), p. 101426. https://doi.org/10.1016/j.xcrp.2023.101426.
+
+Gray, A. (2024) 'ChatGPT ‘contamination’: estimating the prevalence of LLMs in the scholarly literature,' arXiv (Cornell University)[Preprint]. https://doi.org/10.48550/arxiv.2403.16887.
+
+Juzek, T.S. and Ward, Z.B. (2024) 'Why does ChatGPT ‘Delve’ so much? Exploring the sources of lexical overrepresentation in large language models,' arXiv (Cornell University) [Preprint]. https://doi.org/10.48550/arxiv.2412.11385.
+
+Liang, W. et al. (2024) 'Monitoring AI-Modified Content at Scale: A case study on the impact of ChatGPT on AI Conference peer reviews,' arXiv (Cornell University) [Preprint]. https://doi.org/10.48550/arxiv.2403.07183.
